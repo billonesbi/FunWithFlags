@@ -10,9 +10,11 @@ import java.awt.Color; // note the capitalisation and spelling
 public class Italy
 {
     // Fields
-    private final double X = 100.0; // horizontal centre of flag
-    private final double Y = 200.0; // vertical centre of flag
-    private final double SPACE = 200.0; // spaces between stripes
+    private final double LEFT = 100.0; // horizontal centre
+    private final double TOP = 100.0; // vertical centre
+    
+    private final double WIDTH = 100.0; // stripe width
+    private final double HEIGHT = 150.0; // stripe height
     
     /**
      * Constructor for Flags GUI
@@ -32,18 +34,18 @@ public class Italy
         //draw first stripe
         Color fernGreen = new Color(0, 140, 69);
         UI.setColor(fernGreen);
-        UI.fillRect(X, Y, X, Y);
+        UI.fillRect(LEFT, TOP, WIDTH, HEIGHT);
         
         // WHITE STRIPE
         // draw second stripe
         Color brightWhite = new Color(244, 249, 255);
         UI.setColor(brightWhite);
-        UI.fillRect(X+(SPACE/2), Y, X, Y);
+        UI.fillRect(LEFT + WIDTH, TOP, WIDTH, HEIGHT);
         
         // RED STRIPE
         // draw third stripe
         Color flameScarlet = new Color(205, 33, 42);
         UI.setColor(flameScarlet);
-        UI.fillRect(X+SPACE, Y, X, Y);
+        UI.fillRect(LEFT + 2 * WIDTH, TOP, WIDTH, HEIGHT);
     }
 }

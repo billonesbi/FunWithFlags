@@ -12,6 +12,7 @@ public class Switzerland
     // Fields
     private final double X = 100.0; // horizontal centre of flag
     private final double Y = 90.0; // vertical centre of flag
+    
     private final double SPACE = 200.0; // spaces between stripes
     
     /**
@@ -45,6 +46,4 @@ public class Switzerland
         UI.fillRect(X+110, Y+50, X-25, Y+100);
         
     }
-    
-
 }
